@@ -1,7 +1,7 @@
 <template>
   <div class="page">
     <!-- ===== Title ===== -->
-    <h1 class="hero-title">โรงเรียนเทศบาลวัดสระทอง</h1>
+    <h1 class="hero-title">Watsratong municipal school</h1>
 
     <!-- ===== Banner / Slider ===== -->
     <section class="banner">

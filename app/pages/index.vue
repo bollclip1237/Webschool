@@ -47,9 +47,9 @@ export default {
     return {
       currentSlide: 0,
       images: [
-        "/images/slide1.jpg",
-        "/images/slide2.jpg",
-        "/images/slide3.jpg"
+        "/Images/slide1.jpg",
+        "/Images/slide2.jpg",
+        "/Images/slide3.jpg"
       ]
     }
   },

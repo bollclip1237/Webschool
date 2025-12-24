@@ -39,6 +39,48 @@
     </section>
 
   </div>
+
+  <!-- ===== Footer ===== -->
+<footer class="school-footer">
+  <div class="footer-columns">
+    <!-- Column 1 -->
+
+    <div class="footer-col school-info">
+  <img src="/Images/school.png" class="School-Logo" />
+  <div class="school-name">
+    <h3>โรงเรียนเทศบาลวัดสระทอง</h3>
+    <p>สถานศึกษาภายใต้การดูแลของเทศบาลเมืองร้อยเอ็ด</p>
+  </div>
+</div>
+
+    <!-- Column 2 -->
+    <div class="footer-col">
+      <h3>สื่อการเรียนรู้</h3>
+      <ul class="footer-list">
+        <li><a href="https://www.ipst.ac.th/" target="_blank">สสวท.</a></li>
+        <li><a href="https://www.trueplookpanya.com/">ทรูปลูกปัญญา</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3 -->
+    <div class="footer-col">
+      <h3>ลิ้งค์ภายในที่เกี่ยวข้อง</h3>
+      <ul class="footer-list">
+        <li><a href="https://roietmunicipal.go.th/roiet/">เทศบาลเมืองร้อยเอ็ด</a></li>
+        <li><a href="https://www.dopa.go.th/main/web_index">กรมการปกครอง กระทรวงมหาดไทย</a></li>
+        <li><a href="https://www.moe.go.th/">กระทรวงศึกษาธิการ</a></li>
+        <li><a href="https://www.niets.or.th/th/">สทศ.</a></li>
+        <li><a href="https://www.onesqa.or.th/th/index.php">สมศ.</a></li>
+        <li><a href="https://www.ksp.or.th/">คุรุสภา</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    © 2025 โรงเรียนเทศบาลวัดสระทอง
+  </div>
+</footer>
+
 </template>
 
 <script>
@@ -180,4 +222,104 @@ export default {
     margin-bottom: 1rem;
   }
 }
+
+/* ===== Footer ===== */
+
+.School-Logo {
+  display: block;
+  margin: 0 auto 1rem;
+  height: 80px;
+  width: auto;
+}
+
+.footer-col:first-child {
+  text-align: center;
+}
+
+
+.school-footer {
+  background: #1f2937;
+  color: #f3f4f6;
+  padding: 3rem 1rem 1rem;
+  font-size: 0.95rem;
+}
+
+.school-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.School-Logo {
+  height: 90px;
+  width: auto;
+  margin-bottom: 1rem;
+}
+
+.school-name h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+  color: #facc15;
+}
+
+.school-name p {
+  font-size: 0.95rem;
+  color: #f3f4f6;
+}
+
+
+.footer-columns {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1100px;
+  margin: 0 auto;
+  gap: 2rem;
+}
+
+.footer-col {
+  flex: 1;
+  min-width: 250px;
+}
+
+.footer-col h3 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: #facc15;
+}
+
+.footer-col p {
+  margin-bottom: 0.5rem;
+  line-height: 1.6;
+}
+
+.footer-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-list li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-list a,
+.footer-link {
+  color: #93c5fd;
+  text-decoration: none;
+}
+
+.footer-list a:hover,
+.footer-link:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 0.85rem;
+  color: #9ca3af;
+}
+
 </style>
